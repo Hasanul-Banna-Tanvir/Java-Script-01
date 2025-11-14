@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 1900px;
+  margin: auto;
+}
+nav {
+  background-color: #f9f8f6;
+}
+
+nav.active {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  animation: navAnimation 1s alternate;
+}
+@keyframes navAnimation {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0%);
+  }
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+nav ul a {
+  display: inline-block;
+  padding: 20px 45px;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+nav ul a:hover {
+  background-color: #f2e2b1;
+  transition: 1s;
+  border-radius: 25px;
+}
+
+.bottomToTop {
+  position: fixed;
+  right: 30px;
+  bottom: 0px;
+  height: 80px;
+  width: 80px;
+  background: conic-gradient(#8a0421 0%, #8a0421 60%, #b99e9e 60%);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.8s;
+}
+
+.bottomToTop .sub {
+  background-color: aliceblue;
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.bottomToTop a {
+  color: rgb(0, 0, 0);
+}
+.bottomToTop.btnActive {
+  bottom: 30px;
+  visibility: visible;
+  opacity: 1;
+}
+.progressBar {
+  width: 0%;
+  height: 6px;
+  background-color: #8001f7;
+  position: fixed;
+  top: 0;
+}
+#home {
+  height: 1000px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #000;
+  background-color: #efe9e3;
+}
+
+#blog {
+  height: 1000px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #000;
+  background-color: #d9cfc7;
+}
+#shop {
+  height: 1000px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #000;
+  background-color: #c9b59c;
+}
+#catagory {
+  height: 1000px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #000;
+  background-color: #c9b194;
+}
+#contacts {
+  height: 1000px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 1px solid #000;
+  background-color: #a08963;
+}
